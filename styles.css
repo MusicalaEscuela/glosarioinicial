@@ -1,0 +1,131 @@
+:root {
+  --bg: #0b0f18;
+  --card: #131a26;
+  --card-hover: #1a2333;
+  --text-main: #f1f5f9;
+  --text-muted: #a8b3c5;
+  --accent: #5ea4ff;
+  --accent-soft: rgba(94, 164, 255, 0.15);
+  --radius: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text-main);
+}
+
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.header-text p {
+  margin: 2px 0 0 0;
+  color: var(--text-muted);
+}
+
+/* INTRO */
+.intro {
+  margin-bottom: 28px;
+  line-height: 1.55;
+}
+
+.callout {
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  margin-top: 12px;
+}
+
+/* CATEGORY */
+.category {
+  margin-bottom: 34px;
+}
+
+.category h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* GLOSSARY CARD */
+.glossary-card {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: 0.25s ease;
+  cursor: default;
+}
+
+.glossary-card:hover {
+  background: var(--card-hover);
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.glossary-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.glossary-card .short {
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.glossary-card .long {
+  display: none;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* SHOW LONG TEXT ON HOVER */
+.glossary-card:hover .long {
+  display: block;
+}
+
+.glossary-card:hover .short {
+  display: none;
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 42px;
+  padding-top: 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 14px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
